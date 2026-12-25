@@ -48,8 +48,8 @@ This project fine-tunes the Spark-TTS-0.5B model on the OpenSLR Khmer TTS datase
 
 1. **Clone the repository**
 ```bash
-git clone <(https://github.com/LizaSROY)>
-cd <(https://github.com/LizaSROY)>
+git clone <[(https://github.com/LizaSROY/Fine-Tuning-Spark-TTS-0.5B-for-Khmer-Speech-Generation)>
+cd <Fine-Tuning-Spark-TTS-0.5B-for-Khmer-Speech-Generation)>
 ```
 
 2. **Install dependencies**
