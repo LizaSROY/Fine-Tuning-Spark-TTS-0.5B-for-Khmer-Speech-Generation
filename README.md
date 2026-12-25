@@ -48,8 +48,8 @@ This project fine-tunes the Spark-TTS-0.5B model on the OpenSLR Khmer TTS datase
 
 1. **Clone the repository**
 ```bash
-git clone <[your-repo-url](https://github.com/LizaSROY)>
-cd <[repo-name](https://github.com/LizaSROY)>
+git clone <(https://github.com/LizaSROY)>
+cd <(https://github.com/LizaSROY)>
 ```
 
 2. **Install dependencies**
