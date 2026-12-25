@@ -48,8 +48,8 @@ This project fine-tunes the Spark-TTS-0.5B model on the OpenSLR Khmer TTS datase
 
 1. **Clone the repository**
 ```bash
-git clone <your-repo-url>
-cd <repo-name>
+git clone <[your-repo-url](https://github.com/LizaSROY)>
+cd <[repo-name](https://github.com/LizaSROY)>
 ```
 
 2. **Install dependencies**
@@ -191,7 +191,7 @@ pip install unsloth
 - [ ] Real-time streaming
 - [ ] Mobile app deployment
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please:
 
@@ -201,27 +201,22 @@ Contributions are welcome! Please:
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## 📄 License
+## License
 
 This project uses:
 - **Spark-TTS**: [Check original repository for license]
 - **OpenSLR Dataset**: CC BY-SA 4.0
 - **Model**: [Specify your license]
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - **Spark-TTS Team**: For the base TTS model
 - **OpenSLR**: For the Khmer TTS dataset
 - **Unsloth**: For efficient fine-tuning framework
 - **Hugging Face**: For model hosting and tools
 
-## 📞 Contact
 
-For questions or feedback:
-- GitHub Issues: [Your repo issues page]
-- Email: [Your email]
-
-## 📚 References
+## References
 
 - [Spark-TTS Repository](https://github.com/AI4Bharat/IndicTTS/tree/master/Spark-TTS)
 - [OpenSLR Khmer Dataset](https://huggingface.co/datasets/djsamseng/openslr-khmer-tts-asr)
